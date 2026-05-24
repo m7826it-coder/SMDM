@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+.expo/
+dist/
+build/
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+package-lock.json
+yarn.lock
+
+# environment
+.env
+
+# mobile
+android/app/build/
+ios/build/
+*.keystore
+*.jks
+
+# misc
+.DS_Store
+*.log
